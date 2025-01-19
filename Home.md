@@ -1,1 +1,3 @@
-Welcome to the lunadev-2025 wiki!
+Welcome to the lunadev-2025 wiki! The guidebook of the competition can be found [here](https://www.nasa.gov/wp-content/uploads/2024/08/lunaboticsguidebook-2025.pdf?emrc=2a35f5?emrc%3D2a35f5). Most notably, we need to drive autonomously around rocks in the obstacle zone, and move as much material from the excavation zone into the construction zone. Any rocks we hit in the obstacle zone loses us points, and the rocks in the construction zone may be too heavy to move. Being able to have complete hands free operation grants us more points than being able to do each section autonomously with some human intervention in between.
+
+This wiki aims to catalogue all of the systems involved, but it is not guaranteed to be up to date.
