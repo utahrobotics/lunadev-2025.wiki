@@ -20,4 +20,4 @@ The minimum number of mounts and camera boxes needed is 6 each, but any number m
 
 # Notes
 ## Vibration
-Vibrations severely affect the performance of the color cameras and should be minimized. The current plan is to only use the RealSense Cameras when the robot is stationary. Thus, those cameras may vibrate, but the vibrations should cease within a second of the robot becoming stationary.
+Vibrations severely affect the ability for any cameras to identify apriltags and should be minimized. The amount of tolerable vibrations has yet to be measured.
